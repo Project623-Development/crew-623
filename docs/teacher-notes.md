@@ -1,0 +1,2 @@
+# Teacher Notes — approved
+Compact side-by-side New Note and Tap & Talk controls; searchable notes, studio/class/category filters, pin, edit, delete, folders, attachments, reminders, archive, export and private storage. Voice-to-text mandatory with editable transcription and keyboard fallback. Brain Dump and AI categorization preserve original text and require approval. Link post-class check-ins without duplication; personal notes separate. Integrate all dashboard modules. Production implementation pending.
