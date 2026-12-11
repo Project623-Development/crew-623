@@ -1,10 +1,5 @@
 (() => {
   "use strict";
-  const demos = Object.freeze({
-    "running-man": "https://www.steezy.co/posts/how-to-do-the-running-man",
-    "roger-rabbit": "https://www.steezy.co/posts/how-to-do-the-roger-rabbit",
-    "bart-simpson": "https://www.steezy.co/posts/how-to-do-the-bart-simpson"
-  });
   const $ = id => document.getElementById(id);
   const demo = $("demoDialog"), camera = $("practiceDialog");
   const start = $("practiceStart"), stop = $("practiceStop"), live = $("practiceLive");
@@ -47,11 +42,18 @@
   }
   function watch(move) {
     $("demoTitle").textContent = "Watch demo: " + move.name;
-    const link = $("demoLink"), url = Object.hasOwn(demos, move.id) ? demos[move.id] : null;
+    const link = $("demoLink"), tutorial = move.tutorial;
+    let url;
+    try {
+      const parsed = new URL(tutorial?.url);
+      if (parsed.protocol === "https:" && !parsed.username && !parsed.password && tutorial.publisher) url = parsed.href;
+    } catch { /* A missing or malformed tutorial is not a playable demo. */ }
     link.hidden = !url;
-    if (url) link.href = url;
-    else link.removeAttribute("href");
-    $("demoStatus").textContent = url ? "Opens the instructor’s demonstration on STEEZY." : "No verified demo is available for this move yet.";
+    if (url) {
+      link.href = url;
+      link.textContent = "Open demo video on " + tutorial.publisher;
+    } else link.removeAttribute("href");
+    $("demoStatus").textContent = url ? "Opens the publisher’s demonstration in another tab." : "No verified demo is available for this move yet.";
     demo.showModal();
   }
   function stopRecording() {
