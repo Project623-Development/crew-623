@@ -165,7 +165,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-running-man",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "roger-rabbit",
@@ -173,7 +176,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-roger-rabbit",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "bart-simpson",
@@ -181,7 +187,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-bart-simpson",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "cabbage-patch",
@@ -189,7 +198,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-cabbage-patch",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "happy-feet",
@@ -213,7 +225,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-prep-dance-move",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "wop",
@@ -237,7 +252,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-reebok",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "steve-martin",
@@ -253,7 +271,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-biz-markie",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "butterfly",
@@ -325,7 +346,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-dougie",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "reject",
@@ -333,7 +357,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-reject",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "nae-nae",
@@ -429,7 +456,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-do-the-monestary",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "bankhead-bounce",
@@ -453,7 +483,10 @@ window.CREW_MOVEMENTS = [
     "style": "Hip-hop social dances",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": {
+      "url": "https://www.steezy.co/posts/how-to-walk-it-out",
+      "publisher": "STEEZY"
+    }
   },
   {
     "id": "lean-back",
