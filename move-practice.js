@@ -10,7 +10,7 @@
   const start = $("practiceStart"), stop = $("practiceStop"), live = $("practiceLive");
   const view = $("practicePreview"), download = $("practiceDownload"), discard = $("practiceDiscard");
   const status = $("practiceStatus"), indicator = $("practiceIndicator");
-  let stream, recorder, clipUrl, timer, moveId, take = 0;
+  let stream, recorder, clipUrl, timer, moveId, take = 0, pendingCamera = false;
   function release() {
     clearTimeout(timer);
     if (stream) stream.getTracks().forEach(track => track.stop());
@@ -30,6 +30,7 @@
   }
   function closePractice() {
     ++take;
+    pendingCamera = false;
     if (recorder && recorder.state !== "inactive") recorder.stop();
     recorder = undefined;
     release();
@@ -63,22 +64,26 @@
     }
   }
   start.onclick = async () => {
+    if (document.hidden || !camera.open || start.disabled) return;
     clearClip();
     if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
       status.textContent = "Recording isn’t available in this browser. Try opening CREW in Safari or another browser that supports camera recording.";
       return;
     }
     const request = ++take;
+    pendingCamera = true;
     start.disabled = true;
     status.textContent = "Waiting for camera permission…";
     try {
       const obtained = await navigator.mediaDevices.getUserMedia({
         video: { facingMode: "user", width: { ideal: 1280 }, height: { ideal: 720 } }, audio: false
       });
-      if (request !== take || !camera.open) {
+      if (request !== take || !camera.open || document.hidden) {
         obtained.getTracks().forEach(track => track.stop());
+        if (request === take) cancelPendingCamera();
         return;
       }
+      pendingCamera = false;
       stream = obtained;
       live.hidden = false;
       live.srcObject = stream;
@@ -121,6 +126,7 @@
       timer = setTimeout(stopRecording, 60_000);
     } catch {
       if (request !== take) return;
+      pendingCamera = false;
       release();
       recorder = undefined;
       start.disabled = false;
@@ -134,8 +140,16 @@
     start.textContent = "Start recording";
   };
   camera.addEventListener("close", closePractice);
+  function cancelPendingCamera() {
+    ++take;
+    pendingCamera = false;
+    start.disabled = false;
+    status.textContent = "Camera request canceled. Tap Start recording again when you’re ready.";
+  }
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden && recorder?.state === "recording") stopRecording();
+    if (!document.hidden) return;
+    if (pendingCamera) cancelPendingCamera();
+    else if (recorder?.state === "recording") stopRecording();
   });
   window.addEventListener("pagehide", closePractice);
   window.crewMoveActions = move => {
