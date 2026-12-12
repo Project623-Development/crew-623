@@ -519,7 +519,6 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": "https://www.youtube.com/watch?v=vv0cIv0PJng&t=61s",
     "description": "Move the feet through six successive placements around the supporting hands, returning to the starting position.",
-    "clipNote": "Related foundational skill; the complete six-step pattern is not confirmed in this recording.",
     "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
   },
   {
@@ -1314,7 +1313,6 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": "https://www.youtube.com/watch?v=vv0cIv0PJng&t=147s",
     "description": "From a low crouch, transfer weight through the hands and feet while turning the hips and legs around, returning to a stable base.",
-    "clipNote": "Related rotational floorwork; exact Zulu Spin is not confirmed in the recording.",
     "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
   },
   {
