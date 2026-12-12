@@ -1091,9 +1091,24 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": "https://www.youtube.com/watch?v=Z4urL7UOFEk",
+    "tutorial": null,
     "reference": "https://www.steezy.co/instructors/mr-youtube",
-    "description": "Foundational Litefeet party dance; practice timing and rhythmic variations."
+    "description": "Foundational Litefeet party dance; practice timing and rhythmic variations.",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Tone%20Wop%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Mr. YouTube — STEEZY classes (may require subscription)",
+        "url": "https://www.steezy.co/instructors/mr-youtube"
+      },
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "harlem-shake-litefeet",
@@ -1101,7 +1116,18 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": null,
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Harlem%20Shake%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "lock-in",
@@ -1111,7 +1137,22 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "reference": "https://www.steezy.co/instructors/mr-youtube",
-    "description": "Signature Litefeet element with distinct timing, steps and hand actions."
+    "description": "Signature Litefeet element with distinct timing, steps and hand actions.",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Lock%20In%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Mr. YouTube — STEEZY classes (may require subscription)",
+        "url": "https://www.steezy.co/instructors/mr-youtube"
+      },
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "bad-one",
@@ -1121,7 +1162,22 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "reference": "https://www.steezy.co/instructors/mr-youtube",
-    "description": "Foundational party dance with single and double variations."
+    "description": "Foundational party dance with single and double variations.",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Bad%20One%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Mr. YouTube — STEEZY classes (may require subscription)",
+        "url": "https://www.steezy.co/instructors/mr-youtube"
+      },
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "rev-up",
@@ -1129,9 +1185,24 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": "https://www.youtube.com/watch?v=Z4urL7UOFEk",
+    "tutorial": "https://www.youtube.com/watch?v=CJvCzHksm54",
     "reference": "https://www.steezy.co/instructors/mr-youtube",
-    "description": "Foundational step with side-to-side and forward-back variations."
+    "description": "Foundational step with side-to-side and forward-back variations.",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Rev%20Up%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Mr. YouTube — STEEZY classes (may require subscription)",
+        "url": "https://www.steezy.co/instructors/mr-youtube"
+      },
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "chicken-noodle-soup-litefeet",
@@ -1139,7 +1210,18 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": null,
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Chicken%20Noodle%20Soup%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "stomp-krump",
@@ -1252,9 +1334,20 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": null,
+    "tutorial": "https://www.youtube.com/watch?v=K_lHfkXKOjQ",
     "description": "Social dance associated with early Litefeet.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Aunt%20Jackie%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-ankles",
@@ -1264,7 +1357,18 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Footwork family emphasizing ankle articulation and rhythmic changes.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Ankles%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-tic-tac-toe",
@@ -1274,7 +1378,18 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Named Litefeet footwork foundation.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Tic%20Tac%20Toe%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-threads",
@@ -1284,7 +1399,18 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Movement family involving threading limbs through available spaces.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Threads%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-pin-drop",
@@ -1294,7 +1420,18 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Drop variation; learn with an experienced instructor and appropriate floor.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Pin%20Drop%20(Coin%20Drop)%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-hat-tricks",
@@ -1304,7 +1441,18 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Prop manipulation category involving hat rolls and catches.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Hat%20Tricks%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-shoe-tricks",
@@ -1314,7 +1462,18 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Prop manipulation category involving shoe catches and pop-ups.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Shoe%20Tricks%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-jump-tone-whop",
@@ -1324,7 +1483,18 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Jumping variation of Tone Wop.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Jump%20Tone%20Whop%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   },
   {
     "id": "litefeet-fake-out",
@@ -1334,6 +1504,17 @@ window.CREW_MOVEMENTS = [
     "review": "draft",
     "tutorial": null,
     "description": "Variation associated with the Lock In.",
-    "reference": "https://iuda.teachable.com/p/litefeet"
+    "reference": "https://iuda.teachable.com/p/litefeet",
+    "videoSearch": "https://www.youtube.com/results?search_query=Litefeet%20Fake%20Out%20dance%20tutorial",
+    "videoResources": [
+      {
+        "title": "Rennie Harris Street Dance Archive — Litefeet videos",
+        "url": "https://rennieharrisamericanstreetdancearchive.org/5e-knowledge/?_by_dance_styles_-_east_coast=lite-feet"
+      },
+      {
+        "title": "International Urban Dance — instructional course (may require enrollment)",
+        "url": "https://iuda.teachable.com/p/litefeet"
+      }
+    ]
   }
 ];
