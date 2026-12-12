@@ -517,7 +517,10 @@ window.CREW_MOVEMENTS = [
     "style": "Breaking",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": "https://www.youtube.com/watch?v=vv0cIv0PJng&t=61s",
+    "description": "Move the feet through six successive placements around the supporting hands, returning to the starting position.",
+    "clipNote": "Related foundational skill; the complete six-step pattern is not confirmed in this recording.",
+    "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
   },
   {
     "id": "three-step",
@@ -541,7 +544,10 @@ window.CREW_MOVEMENTS = [
     "style": "Breaking",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": "https://www.youtube.com/watch?v=vv0cIv0PJng&t=23s",
+    "description": "From a low crouch, support yourself with one hand, extend one leg across the front while rotating the hips, then retract and alternate sides.",
+    "clipNote": "Possible match to the alternating supported extensions around 6–10 seconds; exact variation not confirmed.",
+    "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
   },
   {
     "id": "coffee-grinder",
@@ -1198,5 +1204,38 @@ window.CREW_MOVEMENTS = [
     "level": 4,
     "review": "draft",
     "tutorial": null
+  },
+  {
+    "id": "kick-outs",
+    "name": "Kick Outs",
+    "style": "Breaking",
+    "level": 2,
+    "review": "draft",
+    "tutorial": "https://www.youtube.com/watch?v=vv0cIv0PJng&t=166s",
+    "description": "From low hand-and-foot support, extend a leg forward or sideways, return to the base and repeat with control.",
+    "clipNote": "Supported leg extensions are visible around 10–24 seconds; exact kick-out variation is provisional.",
+    "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
+  },
+  {
+    "id": "zulu-spin",
+    "name": "Zulu Spin",
+    "style": "Breaking",
+    "level": 2,
+    "review": "draft",
+    "tutorial": "https://www.youtube.com/watch?v=vv0cIv0PJng&t=147s",
+    "description": "From a low crouch, transfer weight through the hands and feet while turning the hips and legs around, returning to a stable base.",
+    "clipNote": "Related rotational floorwork; exact Zulu Spin is not confirmed in the recording.",
+    "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
+  },
+  {
+    "id": "floorwork-weight-transfer",
+    "name": "Supported Floorwork Weight Transfer",
+    "style": "Breaking",
+    "level": 1,
+    "review": "draft",
+    "tutorial": null,
+    "description": "From a low squat, place a hand on the floor, shift weight toward that hand and the supporting foot, extend the free leg gently, then return and alternate.",
+    "clipNote": "Clearly visible as a repeated training drill in the recording; descriptive drill name, not a canonical move name.",
+    "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
   }
 ];
