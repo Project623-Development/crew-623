@@ -1091,7 +1091,9 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": "https://www.youtube.com/watch?v=Z4urL7UOFEk",
+    "reference": "https://www.steezy.co/instructors/mr-youtube",
+    "description": "Foundational Litefeet party dance; practice timing and rhythmic variations."
   },
   {
     "id": "harlem-shake-litefeet",
@@ -1107,7 +1109,9 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": null,
+    "reference": "https://www.steezy.co/instructors/mr-youtube",
+    "description": "Signature Litefeet element with distinct timing, steps and hand actions."
   },
   {
     "id": "bad-one",
@@ -1115,7 +1119,9 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": null,
+    "reference": "https://www.steezy.co/instructors/mr-youtube",
+    "description": "Foundational party dance with single and double variations."
   },
   {
     "id": "rev-up",
@@ -1123,7 +1129,9 @@ window.CREW_MOVEMENTS = [
     "style": "Litefeet",
     "level": 2,
     "review": "draft",
-    "tutorial": null
+    "tutorial": "https://www.youtube.com/watch?v=Z4urL7UOFEk",
+    "reference": "https://www.steezy.co/instructors/mr-youtube",
+    "description": "Foundational step with side-to-side and forward-back variations."
   },
   {
     "id": "chicken-noodle-soup-litefeet",
@@ -1237,5 +1245,95 @@ window.CREW_MOVEMENTS = [
     "description": "From a low squat, place a hand on the floor, shift weight toward that hand and the supporting foot, extend the free leg gently, then return and alternate.",
     "clipNote": "Clearly visible as a repeated training drill in the recording; descriptive drill name, not a canonical move name.",
     "reference": "https://www.rocksteadycrew.com/break-dancing/moves/footwork/"
+  },
+  {
+    "id": "aunt-jackie",
+    "name": "Aunt Jackie",
+    "style": "Litefeet",
+    "level": 2,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Social dance associated with early Litefeet.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-ankles",
+    "name": "Ankles",
+    "style": "Litefeet",
+    "level": 3,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Footwork family emphasizing ankle articulation and rhythmic changes.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-tic-tac-toe",
+    "name": "Tic Tac Toe",
+    "style": "Litefeet",
+    "level": 3,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Named Litefeet footwork foundation.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-threads",
+    "name": "Threads",
+    "style": "Litefeet",
+    "level": 3,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Movement family involving threading limbs through available spaces.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-pin-drop",
+    "name": "Pin Drop (Coin Drop)",
+    "style": "Litefeet",
+    "level": 4,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Drop variation; learn with an experienced instructor and appropriate floor.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-hat-tricks",
+    "name": "Hat Tricks",
+    "style": "Litefeet",
+    "level": 3,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Prop manipulation category involving hat rolls and catches.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-shoe-tricks",
+    "name": "Shoe Tricks",
+    "style": "Litefeet",
+    "level": 4,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Prop manipulation category involving shoe catches and pop-ups.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-jump-tone-whop",
+    "name": "Jump Tone Whop",
+    "style": "Litefeet",
+    "level": 3,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Jumping variation of Tone Wop.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
+  },
+  {
+    "id": "litefeet-fake-out",
+    "name": "Fake Out",
+    "style": "Litefeet",
+    "level": 3,
+    "review": "draft",
+    "tutorial": null,
+    "description": "Variation associated with the Lock In.",
+    "reference": "https://iuda.teachable.com/p/litefeet"
   }
 ];
